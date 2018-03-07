@@ -1,0 +1,2 @@
+# Instalando o maven
+http://mirror.nbtelecom.com.br/apache/maven/maven-3/3.5.2/binaries/apache-maven-3.5.2-bin.zip
