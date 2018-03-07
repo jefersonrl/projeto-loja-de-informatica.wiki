@@ -112,7 +112,123 @@ A saída acima indica que nosso projeto foi construído com sucesso, agora vamos
 
 ## Estrutura básica do projeto maven
 
+vamos entrar na pasta do projeto
+
+C:\Users\Aluno_2>cd pc2helloworld
 
 
+C:\Users\Aluno_2\pc2helloworld>dir
+ O volume na unidade C não tem nome.
+ O Número de Série do Volume é 4E37-3DAA
+
+ Pasta de C:\Users\Aluno_2\pc2helloworld
+
+07/03/2018  20:32    <DIR>          .
+07/03/2018  20:32    <DIR>          ..
+07/03/2018  20:32               786 pom.xml
+07/03/2018  20:32    <DIR>          src
+               1 arquivo(s)            786 bytes
+               3 pasta(s)   368.787.288.064 bytes disponíveis
+
+
+Vamos ver dentro de cada diretório
+
+C:\Users\Aluno_2\pc2helloworld>dir /S
+ O volume na unidade C não tem nome.
+ O Número de Série do Volume é 4E37-3DAA
+
+ Pasta de C:\Users\Aluno_2\pc2helloworld
+
+07/03/2018  20:32    <DIR>          .
+07/03/2018  20:32    <DIR>          ..
+07/03/2018  20:32               786 pom.xml
+07/03/2018  20:32    <DIR>          src
+               1 arquivo(s)            786 bytes
+
+ Pasta de C:\Users\Aluno_2\pc2helloworld\src
+Aqui dentro do diretório sources tem esse main e esse test, porque vcs acham que tem main e test?
+07/03/2018  20:32    <DIR>          .
+07/03/2018  20:32    <DIR>          ..
+07/03/2018  20:32    <DIR>          main
+07/03/2018  20:32    <DIR>          test
+               0 arquivo(s)              0 bytes
+É que dentro do main fica o código do projeto mesmo e dentro do tests fica os códigos de testes automatizados..
+
+
+ Pasta de C:\Users\Aluno_2\pc2helloworld\src\main
+
+07/03/2018  20:32    <DIR>          .
+07/03/2018  20:32    <DIR>          ..
+07/03/2018  20:32    <DIR>          java
+               0 arquivo(s)              0 bytes
+
+ Pasta de C:\Users\Aluno_2\pc2helloworld\src\main\java
+
+07/03/2018  20:32    <DIR>          .
+07/03/2018  20:32    <DIR>          ..
+07/03/2018  20:32    <DIR>          br
+               0 arquivo(s)              0 bytes
+
+ Pasta de C:\Users\Aluno_2\pc2helloworld\src\main\java\br
+
+07/03/2018  20:32    <DIR>          .
+07/03/2018  20:32    <DIR>          ..
+07/03/2018  20:32    <DIR>          edu
+               0 arquivo(s)              0 bytes
+
+ Pasta de C:\Users\Aluno_2\pc2helloworld\src\main\java\br\edu
+
+07/03/2018  20:32    <DIR>          .
+07/03/2018  20:32    <DIR>          ..
+07/03/2018  20:32    <DIR>          eteczl
+               0 arquivo(s)              0 bytes
+
+ Pasta de C:\Users\Aluno_2\pc2helloworld\src\main\java\br\edu\eteczl
+
+07/03/2018  20:32    <DIR>          .
+07/03/2018  20:32    <DIR>          ..
+07/03/2018  20:32               189 App.java
+               1 arquivo(s)            189 bytes
+
+ Pasta de C:\Users\Aluno_2\pc2helloworld\src\test
+
+07/03/2018  20:32    <DIR>          .
+07/03/2018  20:32    <DIR>          ..
+07/03/2018  20:32    <DIR>          java
+               0 arquivo(s)              0 bytes
+
+ Pasta de C:\Users\Aluno_2\pc2helloworld\src\test\java
+
+07/03/2018  20:32    <DIR>          .
+07/03/2018  20:32    <DIR>          ..
+07/03/2018  20:32    <DIR>          br
+               0 arquivo(s)              0 bytes
+
+ Pasta de C:\Users\Aluno_2\pc2helloworld\src\test\java\br
+
+07/03/2018  20:32    <DIR>          .
+07/03/2018  20:32    <DIR>          ..
+07/03/2018  20:32    <DIR>          edu
+               0 arquivo(s)              0 bytes
+
+ Pasta de C:\Users\Aluno_2\pc2helloworld\src\test\java\br\edu
+
+07/03/2018  20:32    <DIR>          .
+07/03/2018  20:32    <DIR>          ..
+07/03/2018  20:32    <DIR>          eteczl
+               0 arquivo(s)              0 bytes
+
+ Pasta de C:\Users\Aluno_2\pc2helloworld\src\test\java\br\edu\eteczl
+
+07/03/2018  20:32    <DIR>          .
+07/03/2018  20:32    <DIR>          ..
+07/03/2018  20:32               679 AppTest.java
+               1 arquivo(s)            679 bytes
+
+     Total de Arquivos na Lista:
+               3 arquivo(s)          1.654 bytes
+              35 pasta(s)   368.787.288.064 bytes disponíveis
+
+C:\Users\Aluno_2\pc2helloworld>
 
 
