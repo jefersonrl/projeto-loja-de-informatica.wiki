@@ -37,7 +37,6 @@ C:\Users\Aluno_2>mvn -version
 'mvn' não é reconhecido como um comando interno
 ou externo, um programa operável ou um arquivo em lotes.
 
-C:\Users\Aluno_2>
 
 Bom então vamos configurar...
 
