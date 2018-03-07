@@ -49,5 +49,70 @@ Default locale: pt_BR, platform encoding: Cp1252
 OS name: "windows 7", version: "6.1", arch: "amd64", family: "windows"
 
 
+Bom já que tá funcionando, vamos criar um projeto então...
+
+## Criando um projeto hello world
+mvn archetype:generate
+
+O maven então vai fazer um monte de downloads e depois sugerir o archetypo mais básico, conforme abaixo
+**Choose a number or apply filter (format: [groupId:]artifactId, case sensitive contains): 1147:**
+Claro que a gente aceita esse archetipo mais básico que é o 1147
+
+A gente aceita também a última versão do archetypo
+Choose org.apache.maven.archetypes:maven-archetype-quickstart version:
+1: 1.0-alpha-1
+2: 1.0-alpha-2
+3: 1.0-alpha-3
+4: 1.0-alpha-4
+5: 1.0
+6: 1.1
+Choose a number: 6:
+
+E então a gente escolhe o nosso groupid que **é a url ao contrário que representa a nossa organização**
+
+Downloaded from central: https://repo.maven.apache.org/maven2/o
+1.jar (6.2 kB at 20 kB/s)
+Define value for property 'groupId': br.edu.eteczl
+
+Depois o nome do projeto
+Define value for property 'artifactId': **pc2helloworld**
+
+E por fim a versão, que a gente vai usar essa mesma que o mvn está sugerindo...
+Define value for property 'version' 1.0-SNAPSHOT: :
+
+
+Define value for property 'package' br.edu.eteczl: :
+Confirm properties configuration:
+groupId: br.edu.eteczl
+artifactId: pc2helloworld
+version: 1.0-SNAPSHOT
+package: br.edu.eteczl
+ Y: :
+[INFO] ----------------------------------------------------------------------------
+[INFO] Using following parameters for creating project from Old (1.x) Archetype: maven-archetype-quickstart:1.1
+[INFO] ----------------------------------------------------------------------------
+[INFO] Parameter: basedir, Value: C:\Users\Aluno_2
+[INFO] Parameter: package, Value: br.edu.eteczl
+[INFO] Parameter: groupId, Value: br.edu.eteczl
+[INFO] Parameter: artifactId, Value: pc2helloworld
+[INFO] Parameter: packageName, Value: br.edu.eteczl
+[INFO] Parameter: version, Value: 1.0-SNAPSHOT
+[INFO] project created from Old (1.x) Archetype in dir: C:\Users\Aluno_2\pc2helloworld
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time: 15:29 min
+[INFO] Finished at: 2018-03-07T20:32:46-03:00
+[INFO] Final Memory: 14M/146M
+[INFO] ------------------------------------------------------------------------
+
+C:\Users\Aluno_2>
+
+A saída acima indica que nosso projeto foi construído com sucesso, agora vamos dar uma olhada nele...
+
+## Estrutura básica do projeto maven
+
+
+
 
 
