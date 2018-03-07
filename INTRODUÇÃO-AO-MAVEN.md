@@ -7,17 +7,17 @@ D:\apache-maven-3.5.2
 
 ## Abre o  o settings.xml e ajuste conforme abaixo
 Esse setting se encontra em D:\apache-maven-3.5.2\conf\settings.xml
-|-->
-<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
-          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd">
-  <!-- localRepository
-   | The path to the local repository maven will use to store artifacts.
-   |
-   | Default: ${user.home}/.m2/repository
-  <localRepository>/path/to/local/repo</localRepository>
-  -->
- ** <localRepository>D:\m2</localRepository>**
+`|-->`
+`<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"`
+          `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
+          `xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd">`
+  `<!-- localRepository`
+   `| The path to the local repository maven will use to store artifacts.`
+   `|`
+   `| Default: ${user.home}/.m2/repository`
+  `<localRepository>/path/to/local/repo</localRepository>`
+  `-->`
+ `** <localRepository>D:\m2</localRepository>**`
 
 ## O maven é feito em java então seu java tem que estar funcionando
 faça o teste da seguinte maneira:
