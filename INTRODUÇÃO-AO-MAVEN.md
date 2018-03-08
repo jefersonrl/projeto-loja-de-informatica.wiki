@@ -81,30 +81,30 @@ E por fim a versão, que a gente vai usar essa mesma que o mvn está sugerindo..
 Define value for property 'version' 1.0-SNAPSHOT: :
 
 
-`Define value for property 'package' br.edu.eteczl: :`
-`Confirm properties configuration:`
-`groupId: br.edu.eteczl`
-`artifactId: pc2helloworld`
-`version: 1.0-SNAPSHOT`
-`package: br.edu.eteczl`
- `Y: :`
-`[INFO] ----------------------------------------------------------------------------`
-`[INFO] Using following parameters for creating project from Old (1.x) Archetype: maven-archetype-quickstart:1.1`
-`[INFO] ----------------------------------------------------------------------------`
-`[INFO] Parameter: basedir, Value: C:\Users\Aluno_2`
-`[INFO] Parameter: package, Value: br.edu.eteczl`
-`[INFO] Parameter: groupId, Value: br.edu.eteczl`
-`[INFO] Parameter: artifactId, Value: pc2helloworld`
-`[INFO] Parameter: packageName, Value: br.edu.eteczl`
-`[INFO] Parameter: version, Value: 1.0-SNAPSHOT`
-`[INFO] project created from Old (1.x) Archetype in dir: C:\Users\Aluno_2\pc2helloworld`
-`[INFO] ------------------------------------------------------------------------`
-`[INFO] BUILD SUCCESS`
-`[INFO] ------------------------------------------------------------------------`
-`[INFO] Total time: 15:29 min`
-`[INFO] Finished at: 2018-03-07T20:32:46-03:00`
-`[INFO] Final Memory: 14M/146M`
-`[INFO] ------------------------------------------------------------------------`
+Define value for property 'package' br.edu.eteczl: :
+Confirm properties configuration:
+groupId: br.edu.eteczl
+artifactId: pc2helloworld
+version: 1.0-SNAPSHOT
+package: br.edu.eteczl
+Y: :
+[INFO] ----------------------------------------------------------------------------
+[INFO] Using following parameters for creating project from Old (1.x) Archetype: maven-archetype-quickstart:1.1
+[INFO] ----------------------------------------------------------------------------
+[INFO] Parameter: basedir, Value: C:\Users\Aluno_2
+[INFO] Parameter: package, Value: br.edu.eteczl
+[INFO] Parameter: groupId, Value: br.edu.eteczl
+[INFO] Parameter: artifactId, Value: pc2helloworld
+[INFO] Parameter: packageName, Value: br.edu.eteczl
+[INFO] Parameter: version, Value: 1.0-SNAPSHOT
+[INFO] project created from Old (1.x) Archetype in dir: C:\Users\Aluno_2\pc2helloworld
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS``
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time: 15:29 min
+[INFO] Finished at: 2018-03-07T20:32:46-03:00
+[INFO] Final Memory: 14M/146M
+[INFO] ------------------------------------------------------------------------
 
 C:\Users\Aluno_2>
 
