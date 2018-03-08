@@ -87,7 +87,8 @@ groupId: br.edu.eteczl
 artifactId: pc2helloworld
 version: 1.0-SNAPSHOT
 package: br.edu.eteczl
-Y: :
+Y: : : 
+<pre>
 [INFO] ----------------------------------------------------------------------------
 [INFO] Using following parameters for creating project from Old (1.x) Archetype: maven-archetype-quickstart:1.1
 [INFO] ----------------------------------------------------------------------------
@@ -105,7 +106,7 @@ Y: :
 [INFO] Finished at: 2018-03-07T20:32:46-03:00
 [INFO] Final Memory: 14M/146M
 [INFO] ------------------------------------------------------------------------
-
+<\pre>
 C:\Users\Aluno_2>
 
 A saída acima indica que nosso projeto foi construído com sucesso, agora vamos dar uma olhada nele...
