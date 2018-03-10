@@ -112,11 +112,9 @@ C:\Users\Aluno_2>
 A saída acima indica que nosso projeto foi construído com sucesso, agora vamos dar uma olhada nele...
 
 ## Estrutura básica do projeto maven
-
 vamos entrar na pasta do projeto
 <pre>
 C:\Users\Aluno_2>cd pc2helloworld
-
 
 C:\Users\Aluno_2\pc2helloworld>dir
  O volume na unidade C não tem nome.
@@ -131,22 +129,22 @@ C:\Users\Aluno_2\pc2helloworld>dir
                1 arquivo(s)            786 bytes
                3 pasta(s)   368.787.288.064 bytes disponíveis
 
+</pre>
 
-Vamos ver dentro de cada diretório
+### Vamos ver dentro de cada diretório
 
-C:\Users\Aluno_2\pc2helloworld>dir /S
- O volume na unidade C não tem nome.
- O Número de Série do Volume é 4E37-3DAA
 
- Pasta de C:\Users\Aluno_2\pc2helloworld
-
+**Pasta de C:\Users\Aluno_2\pc2helloworld**
+<pre>
 07/03/2018  20:32    <DIR>          .
 07/03/2018  20:32    <DIR>          ..
 07/03/2018  20:32               786 pom.xml
 07/03/2018  20:32    <DIR>          src
                1 arquivo(s)            786 bytes
 
- Pasta de C:\Users\Aluno_2\pc2helloworld\src
+</pre>
+ **Pasta de C:\Users\Aluno_2\pc2helloworld\src**
+<pre>
 Aqui dentro do diretório sources tem esse main e esse test, porque vcs acham que tem main e test?
 07/03/2018  20:32    <DIR>          .
 07/03/2018  20:32    <DIR>          ..
