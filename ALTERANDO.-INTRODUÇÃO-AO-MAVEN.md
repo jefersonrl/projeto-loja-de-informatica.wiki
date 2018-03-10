@@ -39,7 +39,7 @@ ou externo, um programa operável ou um arquivo em lotes.
 
 
 Bom então vamos configurar...
-
+<pre>
 `C:\Users\Aluno_2>mvn -version`
 `Apache Maven 3.5.2 (138edd61fd100ec658bfa2d307c43b76940a5d7d; 2017-10-18T05:58:13-02:00)`
 `Maven home: D:\apache-maven-3.5.2\bin\..`
@@ -47,7 +47,7 @@ Bom então vamos configurar...
 `Java home: C:\Program Files\Java\jre1.8.0_73`
 `Default locale: pt_BR, platform encoding: Cp1252`
 `OS name: "windows 7", version: "6.1", arch: "amd64", family: "windows"`
-
+</pre>
 
 Bom já que tá funcionando, vamos criar um projeto então...
 
@@ -80,7 +80,7 @@ Define value for property 'artifactId': **pc2helloworld**
 E por fim a versão, que a gente vai usar essa mesma que o mvn está sugerindo...
 Define value for property 'version' 1.0-SNAPSHOT: :
 
-
+<pre>
 Define value for property 'package' br.edu.eteczl: :
 Confirm properties configuration:
 groupId: br.edu.eteczl
@@ -108,13 +108,13 @@ Y: : :
 [INFO] ------------------------------------------------------------------------
 
 C:\Users\Aluno_2>
-
+</pre>
 A saída acima indica que nosso projeto foi construído com sucesso, agora vamos dar uma olhada nele...
 
 ## Estrutura básica do projeto maven
 
 vamos entrar na pasta do projeto
-
+<pre>
 C:\Users\Aluno_2>cd pc2helloworld
 
 
@@ -231,5 +231,5 @@ Aqui dentro do diretório sources tem esse main e esse test, porque vcs acham qu
               35 pasta(s)   368.787.288.064 bytes disponíveis
 
 C:\Users\Aluno_2\pc2helloworld>
-
+</pre>
 
